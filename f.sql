@@ -1,0 +1,41 @@
+-- 5. How many products exist per category?
+-- 6. Which category has the highest average product price?
+-- 7. Which category has the highest average profit margin (price − cost)?
+-- 8. What are the top 10 most expensive products?
+-- 9. Which 10 products have the lowest stock quantity?
+-- 10. Is there a category where average stock is unusually low compared to others?
+-- Orders
+-- 11. How many total orders are there, and what's the breakdown by order_status (delivered/cancelled/pending etc.)?
+-- 12. What percentage of orders are cancelled?
+-- 13. Which payment method is used the most?
+-- 14. What is the average number of items per order?
+-- 15. Which month had the highest number of orders?
+-- Revenue
+-- 16. What is the total revenue (using quantity * unit_price * (1 - discount_pct/100))?
+-- 17. What is the average order value?
+-- 18. Which product generates the most revenue?
+-- 19. Which category generates the most revenue?
+-- 20. What's the monthly revenue trend — is it growing, flat, or seasonal?
+-- 21. Does discount % correlate with quantity sold (do higher discounts move more units)?
+-- Customers
+-- 22. How many unique customers placed at least one order?
+-- 23. Which 10 customers have placed the most orders?
+-- 24. Which state/city has the most customers?
+-- 25. What does the monthly new-signup trend look like?
+-- 26. What percentage of customers have never placed an order? (customers with 0 rows in orders)
+-- Payments
+-- 27. What percentage of payments are failed vs success?
+-- 28. Is there a payment method that has a noticeably higher failure rate?
+-- Reviews
+-- 29. What is the distribution of ratings (1–5)? Is it skewed toward high or low?
+-- 30. Which products have the highest average rating (with at least 3 reviews)?
+-- 31. Which category has the lowest average rating — worth investigating?
+-- 32. Do higher-priced products get better or worse ratings on average?
+
+
+-- -- SELECT customer_ID, SUM(total_amount) AS "Total"
+-- -- FROM orders
+-- -- WHERE order_date BETWEEN '2022-01-01' AND '2022-03-31'
+-- -- AND customer_city = 'New York'
+-- -- GROUP BY customer_ID
+-- -- ORDER BY Total DESC;
